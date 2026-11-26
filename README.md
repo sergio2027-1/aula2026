@@ -1,2 +1,1 @@
-# aula2026
-aula2026
+O meu projetp de aula de LB do dia 26/11/2026
